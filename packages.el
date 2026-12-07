@@ -1,5 +1,5 @@
 ;; -*- no-byte-compile: t; -*-
-;;; $DOOMDIR/packages.el
+;; $DOOMDIR/packages.el
 
 ;; To install a package:
 ;;
@@ -54,8 +54,12 @@
 ;; (unpin! t)
 
 (package! org-appear)
-(package! auto-dark)
 (package! org-roam-ui)
-(package! doric-themes)
 (package! modus-themes)
-(package! show-font :recipe (:host github :repo "protesilaos/show-font"))
+(package! auto-dark)
+(package! org-modern)
+(package! tidal)
+(package! org-super-agenda)
+(package! org-timeblock)
+(package! sclang)
+(package! base16-theme)
