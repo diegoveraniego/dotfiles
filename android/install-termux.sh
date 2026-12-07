@@ -10,7 +10,7 @@ profile_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
 core_dir="$HOME/.config/emacs"
 
 printf 'Instalando Emacs y herramientas de Doom en Termux...\n'
-pkg install emacs git ripgrep fd clang make pkg-config gh
+pkg install emacs git ripgrep fd clang make pkg-config gh syncthing
 
 if [[ -e "$core_dir" ]]; then
   if [[ ! -x "$core_dir/bin/doom" ]]; then
